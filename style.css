@@ -613,7 +613,7 @@ h3 {
 
 /* =========================================================
    MEDIA QUERY #1: TABLET SCREENS (768px and smaller)
-   Stacks the 3-column About Us Flexbox and Pathway cards.
+   Stacks the 3-column About Us Flexbox, Pathway cards and Table.
    ========================================================= */
 @media screen and (max-width: 768px) {
   .banner-title {
@@ -652,6 +652,34 @@ h3 {
 
   .community-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  table {
+    width: 100%;
+    table-layout: fixed;
+    font-size: 0.85rem;
+    word-wrap: break-word;
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.45rem;
+    line-height: 1.35;
+  }
+
+  /* Give the feature description column slightly more room than the short status columns */
+  th:first-child,
+  td:first-child {
+    width: 44%;
+  }
+
+  th:nth-child(2),
+  td:nth-child(2),
+  th:nth-child(3),
+  td:nth-child(3) {
+    width: 28%;
   }
 }
 
