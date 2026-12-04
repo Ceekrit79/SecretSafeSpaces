@@ -637,6 +637,11 @@ h3 {
     text-align: center;
   }
 
+  .about-box h2 {
+    font-size: 1.15rem;
+    white-space: nowrap;
+  }
+
   .pathway-cards,
   .onboarding-container {
     grid-template-columns: 1fr;
