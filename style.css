@@ -642,6 +642,10 @@ h3 {
     white-space: nowrap;
   }
 
+  .mission-section {
+    padding: 24px 12px !important;
+  }
+
   .pathway-cards,
   .onboarding-container {
     grid-template-columns: 1fr;
@@ -661,16 +665,14 @@ h3 {
   }
 
   .pathway-card h3 {
-    font-size: 1.15rem;
+    font-size: 1.05rem !important;
     line-height: 1.35;
   }
 
   .community-grid {
     grid-template-columns: 1fr;
   }
-}
 
-@media screen and (max-width: 768px) {
   .table-section {
     padding: 20px 8px;
     width: 100%;
