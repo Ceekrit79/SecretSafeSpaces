@@ -670,7 +670,7 @@ h3 {
     margin: 0;
   }
 
-  .santuary-table {
+  .sanctuary-table {
     width: 100% !important;
     min-width: 0 !important;
     table-layout: auto !important;
@@ -678,7 +678,7 @@ h3 {
     font-size: 0.74rem;
   }
 
-  .santuary-table th,
+  .sanctuary-table th,
   .sanctuary-table td {
     padding: 8px 4px !important;
     line-height: 1.25;
