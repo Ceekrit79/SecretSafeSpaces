@@ -725,6 +725,22 @@ h3 {
     display: none;
   }
 
+  .site-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+    padding: 20px 16px;
+  }
+
+  .footer-badge {
+    width: auto;
+    max-width: 90%;
+    padding: 8px 18px;
+    white-space: nowrap;
+  }
+
   .back-to-top {
     display: block;
     margin-top: 8px;
