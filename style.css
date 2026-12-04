@@ -616,6 +616,12 @@ h3 {
    Stacks the 3-column About Us Flexbox, Pathway cards and Table.
    ========================================================= */
 @media screen and (max-width: 768px) {
+  main {
+    padding: 20px 10px !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
   .banner-title {
     display: block;
     margin-right: 0;
@@ -651,16 +657,16 @@ h3 {
     grid-template-columns: 1fr;
     flex-direction: column;
     align-items: center;
-    width: 100%;
-    padding: 0 12px;
-    box-sizing: border-box
+    width: 100% !important;
+    padding: 0 4px !important;
+    box-sizing: border-box !important;
   }
 
   .pathway-card,
   .choice-card {
     width: 100%;
     max-width: 100%;
-    padding: 20px 16px;
+    padding: 18px 14px !important;
     box-sizing: border-box;
   }
 
