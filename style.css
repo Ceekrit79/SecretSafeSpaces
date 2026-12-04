@@ -655,31 +655,35 @@ h3 {
   }
 }
 
-@media (max-width: 768px) {
-  table {
+@media screen and (max-width: 768px) {
+  .table-section {
+    padding: 20px 8px;
     width: 100%;
-    table-layout: fixed;
-    font-size: 0.85rem;
-    word-wrap: break-word;
+    box-sizing: border-box;
   }
 
-  th,
-  td {
-    padding: 0.6rem 0.45rem;
-    line-height: 1.35;
+  .table-wrapper {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 0;
+    margin: 0;
   }
 
-  /* Give the feature description column slightly more room than the short status columns */
-  th:first-child,
-  td:first-child {
-    width: 44%;
+  .santuary-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    table-layout: auto !important;
+    border-collapse: collapse;
+    font-size: 0.74rem;
   }
 
-  th:nth-child(2),
-  td:nth-child(2),
-  th:nth-child(3),
-  td:nth-child(3) {
-    width: 28%;
+  .santuary-table th,
+  .sanctuary-table td {
+    padding: 8px 4px !important;
+    line-height: 1.25;
+    word-break: normal !important;
+    overflow-wrap: normal !important;
   }
 }
 
