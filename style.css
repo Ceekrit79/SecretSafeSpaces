@@ -649,24 +649,23 @@ h3 {
   }
 
   .mission-section {
-    padding: 24px 12px !important;
+    padding: 24px 0px;
+    width: 100%;
   }
 
   .pathway-cards,
   .onboarding-container {
     grid-template-columns: 1fr;
-    flex-direction: column;
-    align-items: center;
-    width: 100% !important;
-    padding: 0 4px !important;
-    box-sizing: border-box !important;
+    width: 100%;
+    padding: 0 auto 24px auto;
+    box-sizing: border-box;
   }
 
   .pathway-card,
   .choice-card {
     width: 100%;
     max-width: 100%;
-    padding: 18px 14px !important;
+    padding: 20px 16px;
     box-sizing: border-box;
   }
 
