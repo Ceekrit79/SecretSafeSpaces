@@ -738,7 +738,7 @@ h3 {
   }
 
   .header {
-    padding: 24px 16px;
+    padding: 24px 8px;
   }
 
   .header h1 {
@@ -792,7 +792,7 @@ h3 {
   }
 
   .header h1 {
-    font-size: 1.35rem;
+    font-size: 1.2rem;
     white-space: nowrap;
   }
 
