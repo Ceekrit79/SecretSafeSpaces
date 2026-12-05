@@ -800,7 +800,14 @@ h3 {
   .pathway-card,
   .choice-card,
   .post-card {
-    padding: 16px;
+    padding: 16px 10px;
+  }
+
+  .about-box h2,
+  .hero-choice-card h2,
+  .hero-choice-card h3 {
+    font-size: 0.98rem !important;
+    white-space: nowrap;
   }
 
   .btn {
