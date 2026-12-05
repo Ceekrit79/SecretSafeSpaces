@@ -138,6 +138,18 @@
         gap: 12px;
     }
 
+    .wip-banner {
+        padding: 14px 10px;
+    }
+
+    .banner-title {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 6px;
+        font-size: 0.98rem;
+        white-space: nowrap;
+    }
+
     .site-footer {
         display: flex;
         flex-direction: column;
