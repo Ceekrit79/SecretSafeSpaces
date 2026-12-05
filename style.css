@@ -676,7 +676,8 @@ h3 {
   }
 
   .pathway-card h3 {
-    font-size: 1.05rem !important;
+    font-size: 0.92rem !important;
+    white-space: nowrap;
     line-height: 1.35;
   }
 
